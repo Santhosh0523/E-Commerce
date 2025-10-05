@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopNow</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Add this inside your <head> tag -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+ <header class="navbar" >
+  <div class="logo">🛍️ ShopNest</div>
+
+  <input type="text" class="search-bar" placeholder="🔍Search for Anything" />
+
+  <button class="hamburger">&#9776;</button>
+  <div class="nav-icons">
+    <!-- Dark/Light Mode Toggle -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+      <i class="fas fa-moon"></i>
+    </button>
+    
+    <!-- Login Dropdown -->
+    <div class="login-dropdown">
+      <button class="login-btn" id="loginBtn">
+        <span class="login-icon">👤</span>
+        <span class="login-text">Login</span>
+        <span class="login-arrow">▼</span>
+      </button>
+      <div class="loginMenu" id="loginMenu">
+        <a href="#">My Profile</a>
+        <a href="#">Orders</a>
+        <a href="#">Wishlist</a>
+        <a href="#">Logout</a>
+      </div>
+    </div>
+
+    <button class="cart-btn">🛒 Cart</button>
+  </div>
+  
+</header>
+
+<section class="hero-slider">
+  <div class="slide active">
+    <img src="images/1.png" alt="Banner 1" class="hero-banner-img" />
+  </div>
+  <div class="slide">
+    <img src="images/22.png" alt="Banner 2" class="hero-banner-img" />
+  </div>
+   <div class="slide">
+    <img src="images/33.png" alt="Banner 3" class="hero-banner-img" />
+  </div>
+   <div class="slide">
+    <img src="images/44.png" alt="Banner 4" class="hero-banner-img" />
+  </div>
+   <div class="slide">
+    <img src="images/55.png" alt="Banner 5" class="hero-banner-img" />
+  </div>
+   <div class="slide">
+    <img src="images/66.png" alt="Banner 6" class="hero-banner-img" />
+  </div>
+   <div class="slide">
+    <img src="images/sss4.png" alt="Banner 7" class="hero-banner-img" />
+  </div>
+   <div class="slide">
+    <img src="images/88.png" alt="Banner 8" class="hero-banner-img" />
+  </div>
+   <div class="slide">
+    <img src="images/99.png" alt="Banner 9" class="hero-banner-img" />
+  </div>
+  <div class="slide">
+    <img src="images/sss1.png" alt="Banner 9" class="hero-banner-img" />
+  </div>
+  <div class="slide">
+    <img src="images/77.png" alt="Banner 9" class="hero-banner-img" />
+  </div>
+  <div class="slide">
+    <img src="images/h.png" alt="Banner 9" class="hero-banner-img" />
+  </div>
+  <!-- Add more slides as needed -->
+  <button class="slider-btn prev">&#10094;</button>
+  <button class="slider-btn next">&#10095;</button>
+</section>
+
+<section class="gallery">
+  <h2 style="margin-left: 2%;">Trending Looks You’ll Love💎</h2>
+  <div class="featured-container">
+  <div class="gallery-item">
+    <button class="heart-btn" aria-label="Add to Wishlist">&#10084;</button>
+    <img src="images/features products/1..avif" alt="Formal Wear">
+    <p>Grace in Every Thread</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/2..webp" alt="Sportswear">
+    <p>Style That Speaks</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/3,.avif" alt="Footwear">
+    <p>Turn Heads Tonight</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="gallery-item">
+    <img src="images/features products/5,.webp" alt="Footwear">
+    <p>Bold & Beautiful</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="gallery-item">
+    <img src="images/features products/4..jpg" alt="Footwear">
+    <p>Layered Elegance</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/9.webp" alt="Footwear">
+    <p>Modish Muse</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/7.webp" alt="Footwear">
+    <p>NüSilk</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div><div class="gallery-item">
+    <img src="images/features products/8.webp" alt="Footwear">
+    <p>TrendTrove</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+</div>
+    <!-- Add more items as needed  Accessories,Casual,Elegant Bridal Chic -->
+
+     <h2 style="margin-left: 2%;">Frames of Fashion</h2>
+  <div class="featured-container">
+  <div class="gallery-item">
+    <img src="images/features products/g1.webp" alt="Formal Wear">
+    <p>Grace in Every Thread</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/g2.webp" alt="Sportswear">
+    <p>Style That Speaks</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/g3.webp" alt="Footwear">
+    <p>Turn Heads Tonight</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="gallery-item">
+    <img src="images/features products/g4.webp" alt="Footwear">
+    <p> Bold & Beautiful</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="gallery-item">
+    <img src="images/features products/g5.webp" alt="Footwear">
+    <p>Layered Elegance</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/g66.webp" alt="Footwear">
+    <p>OptiEdge</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/g77.webp" alt="Footwear">
+    <p>LumeLens</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/g888.jpg" alt="Footwear">
+    <p>ZenFrames</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+    <!-- Add more items in product 3 -->
+
+     <h2 style="margin-left: 2%;">Wrist Royalty</h2>
+  <div class="featured-container">
+  <div class="gallery-item">
+    <img src="images/features products/w1.jpg" alt="Formal Wear">
+    <p>Midnight Alloy</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/w2.jpg" alt="Sportswear">
+    <p>Chrono Edge</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/w4.jpg" alt="Footwear">
+    <p>Luxe Revolve</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="gallery-item">
+    <img src="images/features products/w3.jpg" alt="Footwear">
+    <p>Obsidian Blaze</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="gallery-item">
+    <img src="images/features products/w5.jpg" alt="Footwear">
+    <p>Shadow Titan</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+   <div class="gallery-item">
+    <img src="images/features products/w6.avif" alt="Footwear">
+    <p>EdgeCraft Series</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+   <div class="gallery-item">
+    <img src="images/features products/w7.avif" alt="Footwear">
+    <p>VibeSync</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+   <div class="gallery-item">
+    <img src="images/features products/w8.jpg" alt="Footwear">
+    <p>ModiTime</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+    <!-- Add more items in product 4 -->
+
+    <h2 style="margin-left: 2%;">Next-Gen Machines</h2>
+  <div class="featured-container">
+  <div class="gallery-item">
+    <img src="images/features products/l1.webp" alt="Formal Wear">
+    <p>HP Vortex Pro</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/ii2.jpeg" alt="Sportswear">
+    <p>Acer Swift X</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/ii3.jpg" alt="Footwear">
+    <p>Asus ROG Inferno</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="gallery-item">
+    <img src="images/features products/l44.jpeg" alt="Footwear">
+    <p>MacBook Blaze M2</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="gallery-item">
+    <img src="images/features products/ii5.jpg" alt="Footwear">
+    <p>iPad Flex Air</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/l6.webp" alt="Footwear">
+    <p>Apple MacBook Touch Hybrid</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/l7.webp" alt="Footwear">
+    <p>Infinity CoreBook X</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/i8.webp" alt="Footwear">
+    <p>Lenovo Legion GamerBook</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+<!-- Add product  5-->
+ 
+     
+  </div>
+  
+</section>
+
+<!-- Add this below your current hero-slider section -->
+<section class="hero-secondary">
+  <div class="hero-secondary-content">
+    <img src="images/hero.png" alt="Special Offer" class="hero-secondary-img" />
+    <div class="hero-secondary-text">
+      <h1>Unbeatable Deals Await!</h1>
+      <p>Discover exclusive offers and new arrivals curated just for you.</p>
+      <a href="#mobile-section" class="cta-btn">Shop Now</a>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="mobile-section">
+  <h2 style="margin-left: 2%;">Beauty Meets Technology💎</h2>
+  <div class="featured-container">
+  <div class="gallery-item">
+    <img src="images/features products/ip1.jpeg" alt="Formal Wear">
+    <p>iPhone 15 Pro Max</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/ip2.jpg" alt="Sportswear">
+    <p>Galaxy S24 Ultra</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/ip3.jpg" alt="Sportswear">
+    <p>Realme GT 6 5G</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/ip4.jpg" alt="Sportswear">
+    <p>Xiaomi 14 Ultra</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="gallery-item">
+    <img src="images/features products/ip5.jpg" alt="Sportswear">
+    <p>Motorola Edge 50 Fusion</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div><div class="gallery-item">
+    <img src="images/features products/ip666.jpg" alt="Sportswear">
+    <p>OnePlus 12 Pro</p>
+    <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div><div class="gallery-item">
+    <img src="images/features products/ip.7.jpg" alt="Sportswear">
+    <p>Vivo X100 Pro</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div><div class="gallery-item">
+    <img src="images/features products/ip88.webp" alt="Sportswear">
+    <p>iQOO 12 Legend</p>
+     <div class="product-buttons">
+      <button class="buy-now-btn">Buy Now</button>
+      <button class="wishlist-btn">Add to Cart</button>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!--Single Banner Section-->
+
+<!-- Single Banner Section -->
+<section class="single-banner">
+  <img src="images/hf.png" alt="Big Sale Banner" class="single-banner-img" />
+  <div class="single-banner-text">
+    <h1>Big Sale is Live!</h1>
+  
+    <a href="#mobile-section" class="cta-btn">Shop Now</a>
+  </div>
+</section>
+
+<!--Footer Section-->
+<footer class="site-footer" style="background-color:gray;">
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>ShopNest</h3>
+      <p>Your one-stop shop for fashion, gadgets, and more.</p>
+    </div>
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Offers</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-section">
+      <h4>Follow Us</h4>
+      <div class="footer-social">
+         <footer class="footer-icons-section">
+  <div class="icons"style="display: flex; gap: 10px;">
+    <a href="#" style="--color:#1877F2;"><i class="fa-brands fa-facebook"></i></a>
+    <a href="#" style="--color:#fd1d1d;"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#" style="--color:#ffc600;"><i class="fa-brands fa-snapchat"></i></a>
+   
+    <a href="#" style="--color:#25d366;"><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+</footer>
+      </div>
+      
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2025 ShopNest. All rights reserved.
+  </div>
+</footer>
+  <script src="script.js"></script>
+
+ 
+</body>
+</html>
